@@ -1,0 +1,6 @@
+{
+  "name": "Finance AI Telegram Bot",
+  "description": "Smart personal finance management Telegram bot with aiogram 3, SQLite, and Grok 4.6 AI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+data/*.db
+data/*.db-journal
+data/*.sqlite3
+*.db
+.idea/
+.vscode/
+.DS_Store
+dist/
+node_modules/
